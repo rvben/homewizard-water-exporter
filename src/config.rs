@@ -51,7 +51,7 @@ mod tests {
     #[test]
     fn test_poll_interval_duration() {
         let config = Config {
-            host: "192.168.1.100".to_string(),
+            host: "192.0.2.100".to_string(),
             port: 9899,
             poll_interval: 60,
             log_level: "info".to_string(),
@@ -64,7 +64,7 @@ mod tests {
     #[test]
     fn test_http_timeout_duration() {
         let config = Config {
-            host: "192.168.1.100".to_string(),
+            host: "192.0.2.100".to_string(),
             port: 9899,
             poll_interval: 60,
             log_level: "info".to_string(),
@@ -77,7 +77,7 @@ mod tests {
     #[test]
     fn test_metrics_bind_address() {
         let config = Config {
-            host: "192.168.1.100".to_string(),
+            host: "192.0.2.100".to_string(),
             port: 3000,
             poll_interval: 60,
             log_level: "info".to_string(),
@@ -90,14 +90,14 @@ mod tests {
     #[test]
     fn test_homewizard_url() {
         let config = Config {
-            host: "192.168.1.100".to_string(),
+            host: "192.0.2.100".to_string(),
             port: 9899,
             poll_interval: 60,
             log_level: "info".to_string(),
             http_timeout: 5,
         };
 
-        assert_eq!(config.homewizard_url(), "http://192.168.1.100/api/v1/data");
+        assert_eq!(config.homewizard_url(), "http://192.0.2.100/api/v1/data");
     }
 
     #[test]
@@ -119,7 +119,7 @@ mod tests {
     #[test]
     fn test_config_with_custom_values() {
         let config = Config {
-            host: "192.168.1.100".to_string(),
+            host: "192.0.2.100".to_string(),
             port: 9899,
             poll_interval: 30,
             log_level: "debug".to_string(),
@@ -134,7 +134,7 @@ mod tests {
     #[test]
     fn test_config_edge_cases() {
         let config = Config {
-            host: "192.168.1.100".to_string(),
+            host: "192.0.2.100".to_string(),
             port: 1,
             poll_interval: 1,
             log_level: "trace".to_string(),
@@ -152,7 +152,7 @@ mod tests {
     #[test]
     fn test_config_default_values() {
         let config = Config {
-            host: "192.168.1.100".to_string(),
+            host: "192.0.2.100".to_string(),
             port: 9899,
             poll_interval: 60,
             log_level: "info".to_string(),

@@ -30,12 +30,12 @@ A Rust-based Prometheus exporter for the HomeWizard Water Meter, providing real-
 
 ```bash
 # Using Docker
-docker run -d -p 9899:9899 -e HOMEWIZARD_HOST=192.168.1.241 rvben/homewizard-water-exporter:latest
+docker run -d -p 9899:9899 -e HOMEWIZARD_HOST=192.0.2.241 rvben/homewizard-water-exporter:latest
 
 # Or using pre-built binary
 wget https://github.com/rvben/homewizard-water-exporter/releases/latest/download/homewizard-water-exporter-$(uname -m)-linux.tar.gz
 tar -xzf homewizard-water-exporter-*.tar.gz
-HOMEWIZARD_HOST=192.168.1.241 ./homewizard-water-exporter
+HOMEWIZARD_HOST=192.0.2.241 ./homewizard-water-exporter
 ```
 
 ## Installation
@@ -47,14 +47,14 @@ HOMEWIZARD_HOST=192.168.1.241 ./homewizard-water-exporter
 docker run -d \
   --name homewizard-water-exporter \
   -p 9899:9899 \
-  -e HOMEWIZARD_HOST=192.168.1.241 \
+  -e HOMEWIZARD_HOST=192.0.2.241 \
   rvben/homewizard-water-exporter:latest
 
 # From GitHub Container Registry
 docker run -d \
   --name homewizard-water-exporter \
   -p 9899:9899 \
-  -e HOMEWIZARD_HOST=192.168.1.241 \
+  -e HOMEWIZARD_HOST=192.0.2.241 \
   ghcr.io/rvben/homewizard-water-exporter:latest
 ```
 
@@ -67,14 +67,14 @@ Download the latest release for your platform from the [releases page](https://g
 wget https://github.com/rvben/homewizard-water-exporter/releases/latest/download/homewizard-water-exporter-x86_64-linux.tar.gz
 tar -xzf homewizard-water-exporter-x86_64-linux.tar.gz
 chmod +x homewizard-water-exporter
-HOMEWIZARD_HOST=192.168.1.241 ./homewizard-water-exporter
+HOMEWIZARD_HOST=192.0.2.241 ./homewizard-water-exporter
 ```
 
 ### Using Cargo
 
 ```bash
 cargo install homewizard-water-exporter
-HOMEWIZARD_HOST=192.168.1.241 homewizard-water-exporter
+HOMEWIZARD_HOST=192.0.2.241 homewizard-water-exporter
 ```
 
 ### Building from Source
@@ -88,7 +88,7 @@ cd homewizard-water-exporter
 cargo build --release
 
 # Run the exporter
-HOMEWIZARD_HOST=192.168.1.241 ./target/release/homewizard-water-exporter
+HOMEWIZARD_HOST=192.0.2.241 ./target/release/homewizard-water-exporter
 ```
 
 ## Configuration
@@ -182,13 +182,13 @@ make test
 make check
 
 # Run the exporter locally
-HOMEWIZARD_HOST=192.168.1.241 make run
+HOMEWIZARD_HOST=192.0.2.241 make run
 
 # Build Docker image
 make docker-build
 
 # Run in Docker
-HOMEWIZARD_HOST=192.168.1.241 make docker-run
+HOMEWIZARD_HOST=192.0.2.241 make docker-run
 ```
 
 ## License
